@@ -7,6 +7,7 @@ __pycache__/
 
 # Cocotb / Verilator build & simulation outputs
 sim_build/
+sim_build_trace/
 results.xml
 *.vcd
 *.fst
