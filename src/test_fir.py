@@ -1,17 +1,11 @@
+from src.utils import to_unsigned_16
+
 import cocotb
 from cocotb.clock import Clock
 from cocotb.triggers import RisingEdge, Timer
 
+from golden_model import fir_reference_model, to_signed_16
 
-def to_signed_16(val: int) -> int:
-    """Convert a 16-bit value to signed two's-complement Python int."""
-    val &= 0xFFFF
-    return val - 0x10000 if (val & 0x8000) else val
-
-
-def to_unsigned_16(val: int) -> int:
-    """Mask an integer to its 16-bit two's-complement bit pattern."""
-    return val & 0xFFFF
 
 
 async def reset_dut(dut, cycles: int = 3) -> None:
@@ -89,6 +83,9 @@ async def test_smoke_part1(dut):
     await start_and_wait_done(dut)
     mem_task.cancel()
 
+    expected = fir_reference_model(in_mem)
+    dut._log.info(f"Expected out_mem = {expected}")
     dut._log.info(f"Captured out_mem = {out_mem}")
     assert int(dut.done.value) == 1, "Expected done == 1 after completion"
     assert all(v is not None for v in out_mem), f"Missing writes in out_mem: {out_mem}"
+    assert out_mem == expected, f"Mismatch! expected={expected}, actual={out_mem}"

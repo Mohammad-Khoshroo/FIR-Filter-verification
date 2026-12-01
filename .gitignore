@@ -1,2 +1,12 @@
 # VRDocs engine directory
 .vrdocs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Cocotb / Verilator build & simulation outputs
+sim_build/
+results.xml
+*.vcd
+*.fst
