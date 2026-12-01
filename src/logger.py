@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 RESULTS_DIR = Path(__file__).resolve().parent.parent / "results"
@@ -62,3 +63,78 @@ def save_test_log(
     out_path = RESULTS_DIR / filename
     out_path.write_text("\n".join(lines), encoding="utf-8")
     return out_path
+
+
+def save_suite_results(records: list[dict], prefix: str = "step3") -> None:
+    """Persist multi-test verification log, markdown summary table, and JSON data."""
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+
+    (RESULTS_DIR / f"{prefix}_results.json").write_text(
+        json.dumps(records, indent=2), encoding="utf-8"
+    )
+
+    log_lines = [
+        "================================================================================",
+        "Step 3 - Functional Verification & Automated Checking Log",
+        "================================================================================",
+        "",
+    ]
+    for entry in records:
+        metric = entry.get("metric", "Output y")
+        log_lines.extend(
+            [
+                f"### Test: {entry['test_name']} ({entry['description']})",
+                f"Inputs   x[0..15] : {entry['inputs']}",
+                f"Expected ({metric}) : {entry['expected']}",
+                f"Actual   ({metric}) : {entry['actual']}",
+                f"Matches           : {entry['matches']}/{entry['num_samples']} | Status: {entry['status']}",
+                "Memory Transactions:",
+            ]
+        )
+        for tx in entry["transactions"]:
+            addr_name = "xAddress" if tx["op"] == "READ" else "yAddress"
+            val_name = "xBus  " if tx["op"] == "READ" else "Result"
+            log_lines.append(
+                f"  Cycle {tx['cycle']:3d} | {tx['time_ns']:8.1f} ns | "
+                f"{tx['op']:5s} | {addr_name}={tx['addr']:2d} | {val_name}={tx['value']:6d}"
+            )
+        log_lines.append("")
+
+    (RESULTS_DIR / f"{prefix}_functional.log").write_text(
+        "\n".join(log_lines), encoding="utf-8"
+    )
+
+    md_lines = [
+        "# Step 3 — Functional Verification Summary",
+        "",
+        "| Test Name | Pattern Description | Output Samples | Matches | Status |",
+        "| :--- | :--- | :---: | :---: | :---: |",
+    ]
+    for entry in records:
+        md_lines.append(
+            f"| `{entry['test_name']}` | {entry['description']} | "
+            f"{entry['num_samples']} | {entry['matches']} | **{entry['status']}** |"
+        )
+
+    md_lines.extend(["", "## Sample-by-Sample Details", ""])
+    for entry in records:
+        metric = entry.get("metric", "y[n]")
+        md_lines.extend(
+            [
+                f"### `{entry['test_name']}` — {entry['status']}",
+                "",
+                f"| Index `n` | Input `x[n]` | Expected `{metric}` | Actual `{metric}` | Match |",
+                "| :---: | :---: | :---: | :---: | :---: |",
+            ]
+        )
+        for idx in range(entry["num_samples"]):
+            x_v = entry["inputs"][idx]
+            exp_v = entry["expected"][idx]
+            act_v = entry["actual"][idx]
+            ok = "PASS" if exp_v == act_v else "FAIL"
+            md_lines.append(f"| {idx} | {x_v} | {exp_v} | {act_v} | {ok} |")
+        md_lines.append("")
+
+    (RESULTS_DIR / f"{prefix}_summary.md").write_text(
+        "\n".join(md_lines), encoding="utf-8"
+    )

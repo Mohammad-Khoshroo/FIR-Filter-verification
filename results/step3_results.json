@@ -1,0 +1,2306 @@
+[
+  {
+    "test_name": "test_step3_constant_positive",
+    "description": "Constant positive samples (all 25s)",
+    "metric": "y[n]",
+    "inputs": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "expected": [
+      0,
+      0,
+      25,
+      50,
+      100,
+      150,
+      225,
+      275,
+      300,
+      275,
+      225,
+      150,
+      75,
+      50,
+      75,
+      175
+    ],
+    "actual": [
+      0,
+      0,
+      25,
+      50,
+      100,
+      150,
+      225,
+      275,
+      300,
+      275,
+      225,
+      150,
+      75,
+      50,
+      75,
+      175
+    ],
+    "num_samples": 16,
+    "matches": 16,
+    "status": "PASS",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 5355.0,
+        "op": "READ",
+        "addr": 0,
+        "value": 25
+      },
+      {
+        "cycle": 19,
+        "time_ns": 5515.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 0
+      },
+      {
+        "cycle": 20,
+        "time_ns": 5525.0,
+        "op": "READ",
+        "addr": 1,
+        "value": 25
+      },
+      {
+        "cycle": 35,
+        "time_ns": 5675.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 36,
+        "time_ns": 5685.0,
+        "op": "READ",
+        "addr": 2,
+        "value": 25
+      },
+      {
+        "cycle": 51,
+        "time_ns": 5835.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": 25
+      },
+      {
+        "cycle": 52,
+        "time_ns": 5845.0,
+        "op": "READ",
+        "addr": 3,
+        "value": 25
+      },
+      {
+        "cycle": 67,
+        "time_ns": 5995.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": 50
+      },
+      {
+        "cycle": 68,
+        "time_ns": 6005.0,
+        "op": "READ",
+        "addr": 4,
+        "value": 25
+      },
+      {
+        "cycle": 83,
+        "time_ns": 6155.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": 100
+      },
+      {
+        "cycle": 84,
+        "time_ns": 6165.0,
+        "op": "READ",
+        "addr": 5,
+        "value": 25
+      },
+      {
+        "cycle": 99,
+        "time_ns": 6315.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": 150
+      },
+      {
+        "cycle": 100,
+        "time_ns": 6325.0,
+        "op": "READ",
+        "addr": 6,
+        "value": 25
+      },
+      {
+        "cycle": 115,
+        "time_ns": 6475.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": 225
+      },
+      {
+        "cycle": 116,
+        "time_ns": 6485.0,
+        "op": "READ",
+        "addr": 7,
+        "value": 25
+      },
+      {
+        "cycle": 131,
+        "time_ns": 6635.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": 275
+      },
+      {
+        "cycle": 132,
+        "time_ns": 6645.0,
+        "op": "READ",
+        "addr": 8,
+        "value": 25
+      },
+      {
+        "cycle": 147,
+        "time_ns": 6795.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": 300
+      },
+      {
+        "cycle": 148,
+        "time_ns": 6805.0,
+        "op": "READ",
+        "addr": 9,
+        "value": 25
+      },
+      {
+        "cycle": 163,
+        "time_ns": 6955.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": 275
+      },
+      {
+        "cycle": 164,
+        "time_ns": 6965.0,
+        "op": "READ",
+        "addr": 10,
+        "value": 25
+      },
+      {
+        "cycle": 179,
+        "time_ns": 7115.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": 225
+      },
+      {
+        "cycle": 180,
+        "time_ns": 7125.0,
+        "op": "READ",
+        "addr": 11,
+        "value": 25
+      },
+      {
+        "cycle": 195,
+        "time_ns": 7275.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": 150
+      },
+      {
+        "cycle": 196,
+        "time_ns": 7285.0,
+        "op": "READ",
+        "addr": 12,
+        "value": 25
+      },
+      {
+        "cycle": 211,
+        "time_ns": 7435.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": 75
+      },
+      {
+        "cycle": 212,
+        "time_ns": 7445.0,
+        "op": "READ",
+        "addr": 13,
+        "value": 25
+      },
+      {
+        "cycle": 227,
+        "time_ns": 7595.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": 50
+      },
+      {
+        "cycle": 228,
+        "time_ns": 7605.0,
+        "op": "READ",
+        "addr": 14,
+        "value": 25
+      },
+      {
+        "cycle": 243,
+        "time_ns": 7755.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": 75
+      },
+      {
+        "cycle": 244,
+        "time_ns": 7765.0,
+        "op": "READ",
+        "addr": 15,
+        "value": 25
+      },
+      {
+        "cycle": 259,
+        "time_ns": 7915.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": 175
+      }
+    ]
+  },
+  {
+    "test_name": "test_step3_constant_negative",
+    "description": "Constant negative samples (all -25s)",
+    "metric": "y[n]",
+    "inputs": [
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25,
+      -25
+    ],
+    "expected": [
+      0,
+      0,
+      -25,
+      -50,
+      -100,
+      -150,
+      -225,
+      -275,
+      -300,
+      -275,
+      -225,
+      -150,
+      -75,
+      -50,
+      -75,
+      -175
+    ],
+    "actual": [
+      0,
+      0,
+      -25,
+      -50,
+      -100,
+      -150,
+      -225,
+      -275,
+      -300,
+      -275,
+      -225,
+      -150,
+      -75,
+      -50,
+      -75,
+      -175
+    ],
+    "num_samples": 16,
+    "matches": 16,
+    "status": "PASS",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 7997.0,
+        "op": "READ",
+        "addr": 0,
+        "value": -25
+      },
+      {
+        "cycle": 19,
+        "time_ns": 8157.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 0
+      },
+      {
+        "cycle": 20,
+        "time_ns": 8167.0,
+        "op": "READ",
+        "addr": 1,
+        "value": -25
+      },
+      {
+        "cycle": 35,
+        "time_ns": 8317.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 36,
+        "time_ns": 8327.0,
+        "op": "READ",
+        "addr": 2,
+        "value": -25
+      },
+      {
+        "cycle": 51,
+        "time_ns": 8477.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": -25
+      },
+      {
+        "cycle": 52,
+        "time_ns": 8487.0,
+        "op": "READ",
+        "addr": 3,
+        "value": -25
+      },
+      {
+        "cycle": 67,
+        "time_ns": 8637.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": -50
+      },
+      {
+        "cycle": 68,
+        "time_ns": 8647.0,
+        "op": "READ",
+        "addr": 4,
+        "value": -25
+      },
+      {
+        "cycle": 83,
+        "time_ns": 8797.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": -100
+      },
+      {
+        "cycle": 84,
+        "time_ns": 8807.0,
+        "op": "READ",
+        "addr": 5,
+        "value": -25
+      },
+      {
+        "cycle": 99,
+        "time_ns": 8957.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": -150
+      },
+      {
+        "cycle": 100,
+        "time_ns": 8967.0,
+        "op": "READ",
+        "addr": 6,
+        "value": -25
+      },
+      {
+        "cycle": 115,
+        "time_ns": 9117.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": -225
+      },
+      {
+        "cycle": 116,
+        "time_ns": 9127.0,
+        "op": "READ",
+        "addr": 7,
+        "value": -25
+      },
+      {
+        "cycle": 131,
+        "time_ns": 9277.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": -275
+      },
+      {
+        "cycle": 132,
+        "time_ns": 9287.0,
+        "op": "READ",
+        "addr": 8,
+        "value": -25
+      },
+      {
+        "cycle": 147,
+        "time_ns": 9437.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": -300
+      },
+      {
+        "cycle": 148,
+        "time_ns": 9447.0,
+        "op": "READ",
+        "addr": 9,
+        "value": -25
+      },
+      {
+        "cycle": 163,
+        "time_ns": 9597.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": -275
+      },
+      {
+        "cycle": 164,
+        "time_ns": 9607.0,
+        "op": "READ",
+        "addr": 10,
+        "value": -25
+      },
+      {
+        "cycle": 179,
+        "time_ns": 9757.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": -225
+      },
+      {
+        "cycle": 180,
+        "time_ns": 9767.0,
+        "op": "READ",
+        "addr": 11,
+        "value": -25
+      },
+      {
+        "cycle": 195,
+        "time_ns": 9917.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": -150
+      },
+      {
+        "cycle": 196,
+        "time_ns": 9927.0,
+        "op": "READ",
+        "addr": 12,
+        "value": -25
+      },
+      {
+        "cycle": 211,
+        "time_ns": 10077.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": -75
+      },
+      {
+        "cycle": 212,
+        "time_ns": 10087.0,
+        "op": "READ",
+        "addr": 13,
+        "value": -25
+      },
+      {
+        "cycle": 227,
+        "time_ns": 10237.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": -50
+      },
+      {
+        "cycle": 228,
+        "time_ns": 10247.0,
+        "op": "READ",
+        "addr": 14,
+        "value": -25
+      },
+      {
+        "cycle": 243,
+        "time_ns": 10397.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": -75
+      },
+      {
+        "cycle": 244,
+        "time_ns": 10407.0,
+        "op": "READ",
+        "addr": 15,
+        "value": -25
+      },
+      {
+        "cycle": 259,
+        "time_ns": 10557.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": -175
+      }
+    ]
+  },
+  {
+    "test_name": "test_step3_impulse",
+    "description": "Unit impulse [1, 0, ..., 0]",
+    "metric": "y[n]",
+    "inputs": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      2,
+      1,
+      -1,
+      -2,
+      -3,
+      -3,
+      -1,
+      1,
+      4
+    ],
+    "actual": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      2,
+      1,
+      -1,
+      -2,
+      -3,
+      -3,
+      -1,
+      1,
+      4
+    ],
+    "num_samples": 16,
+    "matches": 16,
+    "status": "PASS",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 10639.0,
+        "op": "READ",
+        "addr": 0,
+        "value": 1
+      },
+      {
+        "cycle": 19,
+        "time_ns": 10799.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 0
+      },
+      {
+        "cycle": 20,
+        "time_ns": 10809.0,
+        "op": "READ",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 35,
+        "time_ns": 10959.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 36,
+        "time_ns": 10969.0,
+        "op": "READ",
+        "addr": 2,
+        "value": 0
+      },
+      {
+        "cycle": 51,
+        "time_ns": 11119.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": 1
+      },
+      {
+        "cycle": 52,
+        "time_ns": 11129.0,
+        "op": "READ",
+        "addr": 3,
+        "value": 0
+      },
+      {
+        "cycle": 67,
+        "time_ns": 11279.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": 1
+      },
+      {
+        "cycle": 68,
+        "time_ns": 11289.0,
+        "op": "READ",
+        "addr": 4,
+        "value": 0
+      },
+      {
+        "cycle": 83,
+        "time_ns": 11439.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": 2
+      },
+      {
+        "cycle": 84,
+        "time_ns": 11449.0,
+        "op": "READ",
+        "addr": 5,
+        "value": 0
+      },
+      {
+        "cycle": 99,
+        "time_ns": 11599.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": 2
+      },
+      {
+        "cycle": 100,
+        "time_ns": 11609.0,
+        "op": "READ",
+        "addr": 6,
+        "value": 0
+      },
+      {
+        "cycle": 115,
+        "time_ns": 11759.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": 3
+      },
+      {
+        "cycle": 116,
+        "time_ns": 11769.0,
+        "op": "READ",
+        "addr": 7,
+        "value": 0
+      },
+      {
+        "cycle": 131,
+        "time_ns": 11919.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": 2
+      },
+      {
+        "cycle": 132,
+        "time_ns": 11929.0,
+        "op": "READ",
+        "addr": 8,
+        "value": 0
+      },
+      {
+        "cycle": 147,
+        "time_ns": 12079.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": 1
+      },
+      {
+        "cycle": 148,
+        "time_ns": 12089.0,
+        "op": "READ",
+        "addr": 9,
+        "value": 0
+      },
+      {
+        "cycle": 163,
+        "time_ns": 12239.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": -1
+      },
+      {
+        "cycle": 164,
+        "time_ns": 12249.0,
+        "op": "READ",
+        "addr": 10,
+        "value": 0
+      },
+      {
+        "cycle": 179,
+        "time_ns": 12399.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": -2
+      },
+      {
+        "cycle": 180,
+        "time_ns": 12409.0,
+        "op": "READ",
+        "addr": 11,
+        "value": 0
+      },
+      {
+        "cycle": 195,
+        "time_ns": 12559.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": -3
+      },
+      {
+        "cycle": 196,
+        "time_ns": 12569.0,
+        "op": "READ",
+        "addr": 12,
+        "value": 0
+      },
+      {
+        "cycle": 211,
+        "time_ns": 12719.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": -3
+      },
+      {
+        "cycle": 212,
+        "time_ns": 12729.0,
+        "op": "READ",
+        "addr": 13,
+        "value": 0
+      },
+      {
+        "cycle": 227,
+        "time_ns": 12879.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": -1
+      },
+      {
+        "cycle": 228,
+        "time_ns": 12889.0,
+        "op": "READ",
+        "addr": 14,
+        "value": 0
+      },
+      {
+        "cycle": 243,
+        "time_ns": 13039.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": 1
+      },
+      {
+        "cycle": 244,
+        "time_ns": 13049.0,
+        "op": "READ",
+        "addr": 15,
+        "value": 0
+      },
+      {
+        "cycle": 259,
+        "time_ns": 13199.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": 4
+      }
+    ]
+  },
+  {
+    "test_name": "test_step3_positive_and_negative",
+    "description": "Mixed positive and negative samples",
+    "metric": "y[n]",
+    "inputs": [
+      12,
+      -8,
+      25,
+      -17,
+      40,
+      -33,
+      5,
+      -50,
+      18,
+      -9,
+      31,
+      -22,
+      14,
+      -6,
+      27,
+      -11
+    ],
+    "expected": [
+      0,
+      0,
+      12,
+      4,
+      41,
+      16,
+      93,
+      23,
+      89,
+      -52,
+      7,
+      -162,
+      -98,
+      -215,
+      -56,
+      -8
+    ],
+    "actual": [
+      0,
+      0,
+      12,
+      4,
+      41,
+      16,
+      93,
+      23,
+      89,
+      -52,
+      7,
+      -162,
+      -98,
+      -215,
+      -56,
+      -8
+    ],
+    "num_samples": 16,
+    "matches": 16,
+    "status": "PASS",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 13281.0,
+        "op": "READ",
+        "addr": 0,
+        "value": 12
+      },
+      {
+        "cycle": 19,
+        "time_ns": 13441.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 0
+      },
+      {
+        "cycle": 20,
+        "time_ns": 13451.0,
+        "op": "READ",
+        "addr": 1,
+        "value": -8
+      },
+      {
+        "cycle": 35,
+        "time_ns": 13601.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 36,
+        "time_ns": 13611.0,
+        "op": "READ",
+        "addr": 2,
+        "value": 25
+      },
+      {
+        "cycle": 51,
+        "time_ns": 13761.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": 12
+      },
+      {
+        "cycle": 52,
+        "time_ns": 13771.0,
+        "op": "READ",
+        "addr": 3,
+        "value": -17
+      },
+      {
+        "cycle": 67,
+        "time_ns": 13921.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": 4
+      },
+      {
+        "cycle": 68,
+        "time_ns": 13931.0,
+        "op": "READ",
+        "addr": 4,
+        "value": 40
+      },
+      {
+        "cycle": 83,
+        "time_ns": 14081.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": 41
+      },
+      {
+        "cycle": 84,
+        "time_ns": 14091.0,
+        "op": "READ",
+        "addr": 5,
+        "value": -33
+      },
+      {
+        "cycle": 99,
+        "time_ns": 14241.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": 16
+      },
+      {
+        "cycle": 100,
+        "time_ns": 14251.0,
+        "op": "READ",
+        "addr": 6,
+        "value": 5
+      },
+      {
+        "cycle": 115,
+        "time_ns": 14401.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": 93
+      },
+      {
+        "cycle": 116,
+        "time_ns": 14411.0,
+        "op": "READ",
+        "addr": 7,
+        "value": -50
+      },
+      {
+        "cycle": 131,
+        "time_ns": 14561.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": 23
+      },
+      {
+        "cycle": 132,
+        "time_ns": 14571.0,
+        "op": "READ",
+        "addr": 8,
+        "value": 18
+      },
+      {
+        "cycle": 147,
+        "time_ns": 14721.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": 89
+      },
+      {
+        "cycle": 148,
+        "time_ns": 14731.0,
+        "op": "READ",
+        "addr": 9,
+        "value": -9
+      },
+      {
+        "cycle": 163,
+        "time_ns": 14881.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": -52
+      },
+      {
+        "cycle": 164,
+        "time_ns": 14891.0,
+        "op": "READ",
+        "addr": 10,
+        "value": 31
+      },
+      {
+        "cycle": 179,
+        "time_ns": 15041.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": 7
+      },
+      {
+        "cycle": 180,
+        "time_ns": 15051.0,
+        "op": "READ",
+        "addr": 11,
+        "value": -22
+      },
+      {
+        "cycle": 195,
+        "time_ns": 15201.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": -162
+      },
+      {
+        "cycle": 196,
+        "time_ns": 15211.0,
+        "op": "READ",
+        "addr": 12,
+        "value": 14
+      },
+      {
+        "cycle": 211,
+        "time_ns": 15361.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": -98
+      },
+      {
+        "cycle": 212,
+        "time_ns": 15371.0,
+        "op": "READ",
+        "addr": 13,
+        "value": -6
+      },
+      {
+        "cycle": 227,
+        "time_ns": 15521.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": -215
+      },
+      {
+        "cycle": 228,
+        "time_ns": 15531.0,
+        "op": "READ",
+        "addr": 14,
+        "value": 27
+      },
+      {
+        "cycle": 243,
+        "time_ns": 15681.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": -56
+      },
+      {
+        "cycle": 244,
+        "time_ns": 15691.0,
+        "op": "READ",
+        "addr": 15,
+        "value": -11
+      },
+      {
+        "cycle": 259,
+        "time_ns": 15841.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": -8
+      }
+    ]
+  },
+  {
+    "test_name": "test_step3_overflow_wraparound",
+    "description": "16-bit signed extremes (truncation & wrap-around)",
+    "metric": "y[n]",
+    "inputs": [
+      32767,
+      -32768,
+      30000,
+      -30000,
+      25000,
+      -25000,
+      16384,
+      -16384,
+      32767,
+      32767,
+      -32768,
+      -32768,
+      12345,
+      -23456,
+      31000,
+      -31000
+    ],
+    "expected": [
+      0,
+      0,
+      32767,
+      -1,
+      -2770,
+      -2,
+      22229,
+      32766,
+      -26921,
+      -29999,
+      11385,
+      13305,
+      26920,
+      -30851,
+      -29045,
+      -8888
+    ],
+    "actual": [
+      0,
+      0,
+      32767,
+      -1,
+      -2770,
+      -2,
+      22229,
+      32766,
+      -26921,
+      -29999,
+      11385,
+      13305,
+      26920,
+      -30851,
+      -29045,
+      -8888
+    ],
+    "num_samples": 16,
+    "matches": 16,
+    "status": "PASS",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 15923.0,
+        "op": "READ",
+        "addr": 0,
+        "value": 32767
+      },
+      {
+        "cycle": 19,
+        "time_ns": 16083.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 0
+      },
+      {
+        "cycle": 20,
+        "time_ns": 16093.0,
+        "op": "READ",
+        "addr": 1,
+        "value": -32768
+      },
+      {
+        "cycle": 35,
+        "time_ns": 16243.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 36,
+        "time_ns": 16253.0,
+        "op": "READ",
+        "addr": 2,
+        "value": 30000
+      },
+      {
+        "cycle": 51,
+        "time_ns": 16403.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": 32767
+      },
+      {
+        "cycle": 52,
+        "time_ns": 16413.0,
+        "op": "READ",
+        "addr": 3,
+        "value": -30000
+      },
+      {
+        "cycle": 67,
+        "time_ns": 16563.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": -1
+      },
+      {
+        "cycle": 68,
+        "time_ns": 16573.0,
+        "op": "READ",
+        "addr": 4,
+        "value": 25000
+      },
+      {
+        "cycle": 83,
+        "time_ns": 16723.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": -2770
+      },
+      {
+        "cycle": 84,
+        "time_ns": 16733.0,
+        "op": "READ",
+        "addr": 5,
+        "value": -25000
+      },
+      {
+        "cycle": 99,
+        "time_ns": 16883.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": -2
+      },
+      {
+        "cycle": 100,
+        "time_ns": 16893.0,
+        "op": "READ",
+        "addr": 6,
+        "value": 16384
+      },
+      {
+        "cycle": 115,
+        "time_ns": 17043.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": 22229
+      },
+      {
+        "cycle": 116,
+        "time_ns": 17053.0,
+        "op": "READ",
+        "addr": 7,
+        "value": -16384
+      },
+      {
+        "cycle": 131,
+        "time_ns": 17203.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": 32766
+      },
+      {
+        "cycle": 132,
+        "time_ns": 17213.0,
+        "op": "READ",
+        "addr": 8,
+        "value": 32767
+      },
+      {
+        "cycle": 147,
+        "time_ns": 17363.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": -26921
+      },
+      {
+        "cycle": 148,
+        "time_ns": 17373.0,
+        "op": "READ",
+        "addr": 9,
+        "value": 32767
+      },
+      {
+        "cycle": 163,
+        "time_ns": 17523.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": -29999
+      },
+      {
+        "cycle": 164,
+        "time_ns": 17533.0,
+        "op": "READ",
+        "addr": 10,
+        "value": -32768
+      },
+      {
+        "cycle": 179,
+        "time_ns": 17683.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": 11385
+      },
+      {
+        "cycle": 180,
+        "time_ns": 17693.0,
+        "op": "READ",
+        "addr": 11,
+        "value": -32768
+      },
+      {
+        "cycle": 195,
+        "time_ns": 17843.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": 13305
+      },
+      {
+        "cycle": 196,
+        "time_ns": 17853.0,
+        "op": "READ",
+        "addr": 12,
+        "value": 12345
+      },
+      {
+        "cycle": 211,
+        "time_ns": 18003.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": 26920
+      },
+      {
+        "cycle": 212,
+        "time_ns": 18013.0,
+        "op": "READ",
+        "addr": 13,
+        "value": -23456
+      },
+      {
+        "cycle": 227,
+        "time_ns": 18163.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": -30851
+      },
+      {
+        "cycle": 228,
+        "time_ns": 18173.0,
+        "op": "READ",
+        "addr": 14,
+        "value": 31000
+      },
+      {
+        "cycle": 243,
+        "time_ns": 18323.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": -29045
+      },
+      {
+        "cycle": 244,
+        "time_ns": 18333.0,
+        "op": "READ",
+        "addr": 15,
+        "value": -31000
+      },
+      {
+        "cycle": 259,
+        "time_ns": 18483.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": -8888
+      }
+    ]
+  },
+  {
+    "test_name": "test_step3_random_seeded",
+    "description": "Random signed 16-bit samples (seed=1405)",
+    "metric": "y[n]",
+    "inputs": [
+      22615,
+      -1283,
+      -1818,
+      -14192,
+      -6449,
+      -1137,
+      11080,
+      21215,
+      3609,
+      -29968,
+      24300,
+      -24819,
+      24537,
+      6748,
+      9728,
+      7629
+    ],
+    "expected": [
+      0,
+      0,
+      22615,
+      21332,
+      -23407,
+      26654,
+      -24534,
+      1775,
+      -16744,
+      12549,
+      16750,
+      9805,
+      22329,
+      -12584,
+      7610,
+      -18184
+    ],
+    "actual": [
+      0,
+      0,
+      22615,
+      21332,
+      -23407,
+      26654,
+      -24534,
+      1775,
+      -16744,
+      12549,
+      16750,
+      9805,
+      22329,
+      -12584,
+      7610,
+      -18184
+    ],
+    "num_samples": 16,
+    "matches": 16,
+    "status": "PASS",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 18565.0,
+        "op": "READ",
+        "addr": 0,
+        "value": 22615
+      },
+      {
+        "cycle": 19,
+        "time_ns": 18725.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 0
+      },
+      {
+        "cycle": 20,
+        "time_ns": 18735.0,
+        "op": "READ",
+        "addr": 1,
+        "value": -1283
+      },
+      {
+        "cycle": 35,
+        "time_ns": 18885.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 36,
+        "time_ns": 18895.0,
+        "op": "READ",
+        "addr": 2,
+        "value": -1818
+      },
+      {
+        "cycle": 51,
+        "time_ns": 19045.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": 22615
+      },
+      {
+        "cycle": 52,
+        "time_ns": 19055.0,
+        "op": "READ",
+        "addr": 3,
+        "value": -14192
+      },
+      {
+        "cycle": 67,
+        "time_ns": 19205.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": 21332
+      },
+      {
+        "cycle": 68,
+        "time_ns": 19215.0,
+        "op": "READ",
+        "addr": 4,
+        "value": -6449
+      },
+      {
+        "cycle": 83,
+        "time_ns": 19365.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": -23407
+      },
+      {
+        "cycle": 84,
+        "time_ns": 19375.0,
+        "op": "READ",
+        "addr": 5,
+        "value": -1137
+      },
+      {
+        "cycle": 99,
+        "time_ns": 19525.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": 26654
+      },
+      {
+        "cycle": 100,
+        "time_ns": 19535.0,
+        "op": "READ",
+        "addr": 6,
+        "value": 11080
+      },
+      {
+        "cycle": 115,
+        "time_ns": 19685.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": -24534
+      },
+      {
+        "cycle": 116,
+        "time_ns": 19695.0,
+        "op": "READ",
+        "addr": 7,
+        "value": 21215
+      },
+      {
+        "cycle": 131,
+        "time_ns": 19845.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": 1775
+      },
+      {
+        "cycle": 132,
+        "time_ns": 19855.0,
+        "op": "READ",
+        "addr": 8,
+        "value": 3609
+      },
+      {
+        "cycle": 147,
+        "time_ns": 20005.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": -16744
+      },
+      {
+        "cycle": 148,
+        "time_ns": 20015.0,
+        "op": "READ",
+        "addr": 9,
+        "value": -29968
+      },
+      {
+        "cycle": 163,
+        "time_ns": 20165.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": 12549
+      },
+      {
+        "cycle": 164,
+        "time_ns": 20175.0,
+        "op": "READ",
+        "addr": 10,
+        "value": 24300
+      },
+      {
+        "cycle": 179,
+        "time_ns": 20325.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": 16750
+      },
+      {
+        "cycle": 180,
+        "time_ns": 20335.0,
+        "op": "READ",
+        "addr": 11,
+        "value": -24819
+      },
+      {
+        "cycle": 195,
+        "time_ns": 20485.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": 9805
+      },
+      {
+        "cycle": 196,
+        "time_ns": 20495.0,
+        "op": "READ",
+        "addr": 12,
+        "value": 24537
+      },
+      {
+        "cycle": 211,
+        "time_ns": 20645.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": 22329
+      },
+      {
+        "cycle": 212,
+        "time_ns": 20655.0,
+        "op": "READ",
+        "addr": 13,
+        "value": 6748
+      },
+      {
+        "cycle": 227,
+        "time_ns": 20805.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": -12584
+      },
+      {
+        "cycle": 228,
+        "time_ns": 20815.0,
+        "op": "READ",
+        "addr": 14,
+        "value": 9728
+      },
+      {
+        "cycle": 243,
+        "time_ns": 20965.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": 7610
+      },
+      {
+        "cycle": 244,
+        "time_ns": 20975.0,
+        "op": "READ",
+        "addr": 15,
+        "value": 7629
+      },
+      {
+        "cycle": 259,
+        "time_ns": 21125.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": -18184
+      }
+    ]
+  },
+  {
+    "test_name": "test_step3_back_to_back_no_reset",
+    "description": "Back-to-back run without rst (Run1=[100]*16, Run2=[1]*16)",
+    "metric": "y[n]",
+    "inputs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "expected": [
+      0,
+      0,
+      1,
+      2,
+      4,
+      6,
+      9,
+      11,
+      12,
+      11,
+      9,
+      6,
+      3,
+      2,
+      3,
+      7
+    ],
+    "actual": [
+      700,
+      700,
+      601,
+      502,
+      304,
+      106,
+      -191,
+      -389,
+      -488,
+      -389,
+      -191,
+      106,
+      403,
+      502,
+      403,
+      7
+    ],
+    "num_samples": 16,
+    "matches": 1,
+    "status": "FAIL",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 23807.0,
+        "op": "READ",
+        "addr": 0,
+        "value": 1
+      },
+      {
+        "cycle": 19,
+        "time_ns": 23967.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 700
+      },
+      {
+        "cycle": 20,
+        "time_ns": 23977.0,
+        "op": "READ",
+        "addr": 1,
+        "value": 1
+      },
+      {
+        "cycle": 35,
+        "time_ns": 24127.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 700
+      },
+      {
+        "cycle": 36,
+        "time_ns": 24137.0,
+        "op": "READ",
+        "addr": 2,
+        "value": 1
+      },
+      {
+        "cycle": 51,
+        "time_ns": 24287.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": 601
+      },
+      {
+        "cycle": 52,
+        "time_ns": 24297.0,
+        "op": "READ",
+        "addr": 3,
+        "value": 1
+      },
+      {
+        "cycle": 67,
+        "time_ns": 24447.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": 502
+      },
+      {
+        "cycle": 68,
+        "time_ns": 24457.0,
+        "op": "READ",
+        "addr": 4,
+        "value": 1
+      },
+      {
+        "cycle": 83,
+        "time_ns": 24607.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": 304
+      },
+      {
+        "cycle": 84,
+        "time_ns": 24617.0,
+        "op": "READ",
+        "addr": 5,
+        "value": 1
+      },
+      {
+        "cycle": 99,
+        "time_ns": 24767.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": 106
+      },
+      {
+        "cycle": 100,
+        "time_ns": 24777.0,
+        "op": "READ",
+        "addr": 6,
+        "value": 1
+      },
+      {
+        "cycle": 115,
+        "time_ns": 24927.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": -191
+      },
+      {
+        "cycle": 116,
+        "time_ns": 24937.0,
+        "op": "READ",
+        "addr": 7,
+        "value": 1
+      },
+      {
+        "cycle": 131,
+        "time_ns": 25087.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": -389
+      },
+      {
+        "cycle": 132,
+        "time_ns": 25097.0,
+        "op": "READ",
+        "addr": 8,
+        "value": 1
+      },
+      {
+        "cycle": 147,
+        "time_ns": 25247.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": -488
+      },
+      {
+        "cycle": 148,
+        "time_ns": 25257.0,
+        "op": "READ",
+        "addr": 9,
+        "value": 1
+      },
+      {
+        "cycle": 163,
+        "time_ns": 25407.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": -389
+      },
+      {
+        "cycle": 164,
+        "time_ns": 25417.0,
+        "op": "READ",
+        "addr": 10,
+        "value": 1
+      },
+      {
+        "cycle": 179,
+        "time_ns": 25567.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": -191
+      },
+      {
+        "cycle": 180,
+        "time_ns": 25577.0,
+        "op": "READ",
+        "addr": 11,
+        "value": 1
+      },
+      {
+        "cycle": 195,
+        "time_ns": 25727.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": 106
+      },
+      {
+        "cycle": 196,
+        "time_ns": 25737.0,
+        "op": "READ",
+        "addr": 12,
+        "value": 1
+      },
+      {
+        "cycle": 211,
+        "time_ns": 25887.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": 403
+      },
+      {
+        "cycle": 212,
+        "time_ns": 25897.0,
+        "op": "READ",
+        "addr": 13,
+        "value": 1
+      },
+      {
+        "cycle": 227,
+        "time_ns": 26047.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": 502
+      },
+      {
+        "cycle": 228,
+        "time_ns": 26057.0,
+        "op": "READ",
+        "addr": 14,
+        "value": 1
+      },
+      {
+        "cycle": 243,
+        "time_ns": 26207.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": 403
+      },
+      {
+        "cycle": 244,
+        "time_ns": 26217.0,
+        "op": "READ",
+        "addr": 15,
+        "value": 1
+      },
+      {
+        "cycle": 259,
+        "time_ns": 26367.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": 7
+      }
+    ]
+  },
+  {
+    "test_name": "test_step3_tap_cycle_latency",
+    "description": "Cycle latency check (READ-to-WRITE must be 17 cycles for all 16 taps)",
+    "metric": "cycles",
+    "inputs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "expected": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17
+    ],
+    "actual": [
+      16,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "num_samples": 16,
+    "matches": 0,
+    "status": "FAIL",
+    "transactions": [
+      {
+        "cycle": 3,
+        "time_ns": 26449.0,
+        "op": "READ",
+        "addr": 0,
+        "value": 1
+      },
+      {
+        "cycle": 19,
+        "time_ns": 26609.0,
+        "op": "WRITE",
+        "addr": 0,
+        "value": 0
+      },
+      {
+        "cycle": 20,
+        "time_ns": 26619.0,
+        "op": "READ",
+        "addr": 1,
+        "value": 1
+      },
+      {
+        "cycle": 35,
+        "time_ns": 26769.0,
+        "op": "WRITE",
+        "addr": 1,
+        "value": 0
+      },
+      {
+        "cycle": 36,
+        "time_ns": 26779.0,
+        "op": "READ",
+        "addr": 2,
+        "value": 1
+      },
+      {
+        "cycle": 51,
+        "time_ns": 26929.0,
+        "op": "WRITE",
+        "addr": 2,
+        "value": 1
+      },
+      {
+        "cycle": 52,
+        "time_ns": 26939.0,
+        "op": "READ",
+        "addr": 3,
+        "value": 1
+      },
+      {
+        "cycle": 67,
+        "time_ns": 27089.0,
+        "op": "WRITE",
+        "addr": 3,
+        "value": 2
+      },
+      {
+        "cycle": 68,
+        "time_ns": 27099.0,
+        "op": "READ",
+        "addr": 4,
+        "value": 1
+      },
+      {
+        "cycle": 83,
+        "time_ns": 27249.0,
+        "op": "WRITE",
+        "addr": 4,
+        "value": 4
+      },
+      {
+        "cycle": 84,
+        "time_ns": 27259.0,
+        "op": "READ",
+        "addr": 5,
+        "value": 1
+      },
+      {
+        "cycle": 99,
+        "time_ns": 27409.0,
+        "op": "WRITE",
+        "addr": 5,
+        "value": 6
+      },
+      {
+        "cycle": 100,
+        "time_ns": 27419.0,
+        "op": "READ",
+        "addr": 6,
+        "value": 1
+      },
+      {
+        "cycle": 115,
+        "time_ns": 27569.0,
+        "op": "WRITE",
+        "addr": 6,
+        "value": 9
+      },
+      {
+        "cycle": 116,
+        "time_ns": 27579.0,
+        "op": "READ",
+        "addr": 7,
+        "value": 1
+      },
+      {
+        "cycle": 131,
+        "time_ns": 27729.0,
+        "op": "WRITE",
+        "addr": 7,
+        "value": 11
+      },
+      {
+        "cycle": 132,
+        "time_ns": 27739.0,
+        "op": "READ",
+        "addr": 8,
+        "value": 1
+      },
+      {
+        "cycle": 147,
+        "time_ns": 27889.0,
+        "op": "WRITE",
+        "addr": 8,
+        "value": 12
+      },
+      {
+        "cycle": 148,
+        "time_ns": 27899.0,
+        "op": "READ",
+        "addr": 9,
+        "value": 1
+      },
+      {
+        "cycle": 163,
+        "time_ns": 28049.0,
+        "op": "WRITE",
+        "addr": 9,
+        "value": 11
+      },
+      {
+        "cycle": 164,
+        "time_ns": 28059.0,
+        "op": "READ",
+        "addr": 10,
+        "value": 1
+      },
+      {
+        "cycle": 179,
+        "time_ns": 28209.0,
+        "op": "WRITE",
+        "addr": 10,
+        "value": 9
+      },
+      {
+        "cycle": 180,
+        "time_ns": 28219.0,
+        "op": "READ",
+        "addr": 11,
+        "value": 1
+      },
+      {
+        "cycle": 195,
+        "time_ns": 28369.0,
+        "op": "WRITE",
+        "addr": 11,
+        "value": 6
+      },
+      {
+        "cycle": 196,
+        "time_ns": 28379.0,
+        "op": "READ",
+        "addr": 12,
+        "value": 1
+      },
+      {
+        "cycle": 211,
+        "time_ns": 28529.0,
+        "op": "WRITE",
+        "addr": 12,
+        "value": 3
+      },
+      {
+        "cycle": 212,
+        "time_ns": 28539.0,
+        "op": "READ",
+        "addr": 13,
+        "value": 1
+      },
+      {
+        "cycle": 227,
+        "time_ns": 28689.0,
+        "op": "WRITE",
+        "addr": 13,
+        "value": 2
+      },
+      {
+        "cycle": 228,
+        "time_ns": 28699.0,
+        "op": "READ",
+        "addr": 14,
+        "value": 1
+      },
+      {
+        "cycle": 243,
+        "time_ns": 28849.0,
+        "op": "WRITE",
+        "addr": 14,
+        "value": 3
+      },
+      {
+        "cycle": 244,
+        "time_ns": 28859.0,
+        "op": "READ",
+        "addr": 15,
+        "value": 1
+      },
+      {
+        "cycle": 259,
+        "time_ns": 29009.0,
+        "op": "WRITE",
+        "addr": 15,
+        "value": 7
+      }
+    ]
+  }
+]

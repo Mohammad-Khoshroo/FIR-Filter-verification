@@ -1,0 +1,315 @@
+================================================================================
+Step 3 - Functional Verification & Automated Checking Log
+================================================================================
+
+### Test: test_step3_constant_positive (Constant positive samples (all 25s))
+Inputs   x[0..15] : [25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25]
+Expected (y[n]) : [0, 0, 25, 50, 100, 150, 225, 275, 300, 275, 225, 150, 75, 50, 75, 175]
+Actual   (y[n]) : [0, 0, 25, 50, 100, 150, 225, 275, 300, 275, 225, 150, 75, 50, 75, 175]
+Matches           : 16/16 | Status: PASS
+Memory Transactions:
+  Cycle   3 |   5355.0 ns | READ  | xAddress= 0 | xBus  =    25
+  Cycle  19 |   5515.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |   5525.0 ns | READ  | xAddress= 1 | xBus  =    25
+  Cycle  35 |   5675.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |   5685.0 ns | READ  | xAddress= 2 | xBus  =    25
+  Cycle  51 |   5835.0 ns | WRITE | yAddress= 2 | Result=    25
+  Cycle  52 |   5845.0 ns | READ  | xAddress= 3 | xBus  =    25
+  Cycle  67 |   5995.0 ns | WRITE | yAddress= 3 | Result=    50
+  Cycle  68 |   6005.0 ns | READ  | xAddress= 4 | xBus  =    25
+  Cycle  83 |   6155.0 ns | WRITE | yAddress= 4 | Result=   100
+  Cycle  84 |   6165.0 ns | READ  | xAddress= 5 | xBus  =    25
+  Cycle  99 |   6315.0 ns | WRITE | yAddress= 5 | Result=   150
+  Cycle 100 |   6325.0 ns | READ  | xAddress= 6 | xBus  =    25
+  Cycle 115 |   6475.0 ns | WRITE | yAddress= 6 | Result=   225
+  Cycle 116 |   6485.0 ns | READ  | xAddress= 7 | xBus  =    25
+  Cycle 131 |   6635.0 ns | WRITE | yAddress= 7 | Result=   275
+  Cycle 132 |   6645.0 ns | READ  | xAddress= 8 | xBus  =    25
+  Cycle 147 |   6795.0 ns | WRITE | yAddress= 8 | Result=   300
+  Cycle 148 |   6805.0 ns | READ  | xAddress= 9 | xBus  =    25
+  Cycle 163 |   6955.0 ns | WRITE | yAddress= 9 | Result=   275
+  Cycle 164 |   6965.0 ns | READ  | xAddress=10 | xBus  =    25
+  Cycle 179 |   7115.0 ns | WRITE | yAddress=10 | Result=   225
+  Cycle 180 |   7125.0 ns | READ  | xAddress=11 | xBus  =    25
+  Cycle 195 |   7275.0 ns | WRITE | yAddress=11 | Result=   150
+  Cycle 196 |   7285.0 ns | READ  | xAddress=12 | xBus  =    25
+  Cycle 211 |   7435.0 ns | WRITE | yAddress=12 | Result=    75
+  Cycle 212 |   7445.0 ns | READ  | xAddress=13 | xBus  =    25
+  Cycle 227 |   7595.0 ns | WRITE | yAddress=13 | Result=    50
+  Cycle 228 |   7605.0 ns | READ  | xAddress=14 | xBus  =    25
+  Cycle 243 |   7755.0 ns | WRITE | yAddress=14 | Result=    75
+  Cycle 244 |   7765.0 ns | READ  | xAddress=15 | xBus  =    25
+  Cycle 259 |   7915.0 ns | WRITE | yAddress=15 | Result=   175
+
+### Test: test_step3_constant_negative (Constant negative samples (all -25s))
+Inputs   x[0..15] : [-25, -25, -25, -25, -25, -25, -25, -25, -25, -25, -25, -25, -25, -25, -25, -25]
+Expected (y[n]) : [0, 0, -25, -50, -100, -150, -225, -275, -300, -275, -225, -150, -75, -50, -75, -175]
+Actual   (y[n]) : [0, 0, -25, -50, -100, -150, -225, -275, -300, -275, -225, -150, -75, -50, -75, -175]
+Matches           : 16/16 | Status: PASS
+Memory Transactions:
+  Cycle   3 |   7997.0 ns | READ  | xAddress= 0 | xBus  =   -25
+  Cycle  19 |   8157.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |   8167.0 ns | READ  | xAddress= 1 | xBus  =   -25
+  Cycle  35 |   8317.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |   8327.0 ns | READ  | xAddress= 2 | xBus  =   -25
+  Cycle  51 |   8477.0 ns | WRITE | yAddress= 2 | Result=   -25
+  Cycle  52 |   8487.0 ns | READ  | xAddress= 3 | xBus  =   -25
+  Cycle  67 |   8637.0 ns | WRITE | yAddress= 3 | Result=   -50
+  Cycle  68 |   8647.0 ns | READ  | xAddress= 4 | xBus  =   -25
+  Cycle  83 |   8797.0 ns | WRITE | yAddress= 4 | Result=  -100
+  Cycle  84 |   8807.0 ns | READ  | xAddress= 5 | xBus  =   -25
+  Cycle  99 |   8957.0 ns | WRITE | yAddress= 5 | Result=  -150
+  Cycle 100 |   8967.0 ns | READ  | xAddress= 6 | xBus  =   -25
+  Cycle 115 |   9117.0 ns | WRITE | yAddress= 6 | Result=  -225
+  Cycle 116 |   9127.0 ns | READ  | xAddress= 7 | xBus  =   -25
+  Cycle 131 |   9277.0 ns | WRITE | yAddress= 7 | Result=  -275
+  Cycle 132 |   9287.0 ns | READ  | xAddress= 8 | xBus  =   -25
+  Cycle 147 |   9437.0 ns | WRITE | yAddress= 8 | Result=  -300
+  Cycle 148 |   9447.0 ns | READ  | xAddress= 9 | xBus  =   -25
+  Cycle 163 |   9597.0 ns | WRITE | yAddress= 9 | Result=  -275
+  Cycle 164 |   9607.0 ns | READ  | xAddress=10 | xBus  =   -25
+  Cycle 179 |   9757.0 ns | WRITE | yAddress=10 | Result=  -225
+  Cycle 180 |   9767.0 ns | READ  | xAddress=11 | xBus  =   -25
+  Cycle 195 |   9917.0 ns | WRITE | yAddress=11 | Result=  -150
+  Cycle 196 |   9927.0 ns | READ  | xAddress=12 | xBus  =   -25
+  Cycle 211 |  10077.0 ns | WRITE | yAddress=12 | Result=   -75
+  Cycle 212 |  10087.0 ns | READ  | xAddress=13 | xBus  =   -25
+  Cycle 227 |  10237.0 ns | WRITE | yAddress=13 | Result=   -50
+  Cycle 228 |  10247.0 ns | READ  | xAddress=14 | xBus  =   -25
+  Cycle 243 |  10397.0 ns | WRITE | yAddress=14 | Result=   -75
+  Cycle 244 |  10407.0 ns | READ  | xAddress=15 | xBus  =   -25
+  Cycle 259 |  10557.0 ns | WRITE | yAddress=15 | Result=  -175
+
+### Test: test_step3_impulse (Unit impulse [1, 0, ..., 0])
+Inputs   x[0..15] : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Expected (y[n]) : [0, 0, 1, 1, 2, 2, 3, 2, 1, -1, -2, -3, -3, -1, 1, 4]
+Actual   (y[n]) : [0, 0, 1, 1, 2, 2, 3, 2, 1, -1, -2, -3, -3, -1, 1, 4]
+Matches           : 16/16 | Status: PASS
+Memory Transactions:
+  Cycle   3 |  10639.0 ns | READ  | xAddress= 0 | xBus  =     1
+  Cycle  19 |  10799.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |  10809.0 ns | READ  | xAddress= 1 | xBus  =     0
+  Cycle  35 |  10959.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |  10969.0 ns | READ  | xAddress= 2 | xBus  =     0
+  Cycle  51 |  11119.0 ns | WRITE | yAddress= 2 | Result=     1
+  Cycle  52 |  11129.0 ns | READ  | xAddress= 3 | xBus  =     0
+  Cycle  67 |  11279.0 ns | WRITE | yAddress= 3 | Result=     1
+  Cycle  68 |  11289.0 ns | READ  | xAddress= 4 | xBus  =     0
+  Cycle  83 |  11439.0 ns | WRITE | yAddress= 4 | Result=     2
+  Cycle  84 |  11449.0 ns | READ  | xAddress= 5 | xBus  =     0
+  Cycle  99 |  11599.0 ns | WRITE | yAddress= 5 | Result=     2
+  Cycle 100 |  11609.0 ns | READ  | xAddress= 6 | xBus  =     0
+  Cycle 115 |  11759.0 ns | WRITE | yAddress= 6 | Result=     3
+  Cycle 116 |  11769.0 ns | READ  | xAddress= 7 | xBus  =     0
+  Cycle 131 |  11919.0 ns | WRITE | yAddress= 7 | Result=     2
+  Cycle 132 |  11929.0 ns | READ  | xAddress= 8 | xBus  =     0
+  Cycle 147 |  12079.0 ns | WRITE | yAddress= 8 | Result=     1
+  Cycle 148 |  12089.0 ns | READ  | xAddress= 9 | xBus  =     0
+  Cycle 163 |  12239.0 ns | WRITE | yAddress= 9 | Result=    -1
+  Cycle 164 |  12249.0 ns | READ  | xAddress=10 | xBus  =     0
+  Cycle 179 |  12399.0 ns | WRITE | yAddress=10 | Result=    -2
+  Cycle 180 |  12409.0 ns | READ  | xAddress=11 | xBus  =     0
+  Cycle 195 |  12559.0 ns | WRITE | yAddress=11 | Result=    -3
+  Cycle 196 |  12569.0 ns | READ  | xAddress=12 | xBus  =     0
+  Cycle 211 |  12719.0 ns | WRITE | yAddress=12 | Result=    -3
+  Cycle 212 |  12729.0 ns | READ  | xAddress=13 | xBus  =     0
+  Cycle 227 |  12879.0 ns | WRITE | yAddress=13 | Result=    -1
+  Cycle 228 |  12889.0 ns | READ  | xAddress=14 | xBus  =     0
+  Cycle 243 |  13039.0 ns | WRITE | yAddress=14 | Result=     1
+  Cycle 244 |  13049.0 ns | READ  | xAddress=15 | xBus  =     0
+  Cycle 259 |  13199.0 ns | WRITE | yAddress=15 | Result=     4
+
+### Test: test_step3_positive_and_negative (Mixed positive and negative samples)
+Inputs   x[0..15] : [12, -8, 25, -17, 40, -33, 5, -50, 18, -9, 31, -22, 14, -6, 27, -11]
+Expected (y[n]) : [0, 0, 12, 4, 41, 16, 93, 23, 89, -52, 7, -162, -98, -215, -56, -8]
+Actual   (y[n]) : [0, 0, 12, 4, 41, 16, 93, 23, 89, -52, 7, -162, -98, -215, -56, -8]
+Matches           : 16/16 | Status: PASS
+Memory Transactions:
+  Cycle   3 |  13281.0 ns | READ  | xAddress= 0 | xBus  =    12
+  Cycle  19 |  13441.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |  13451.0 ns | READ  | xAddress= 1 | xBus  =    -8
+  Cycle  35 |  13601.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |  13611.0 ns | READ  | xAddress= 2 | xBus  =    25
+  Cycle  51 |  13761.0 ns | WRITE | yAddress= 2 | Result=    12
+  Cycle  52 |  13771.0 ns | READ  | xAddress= 3 | xBus  =   -17
+  Cycle  67 |  13921.0 ns | WRITE | yAddress= 3 | Result=     4
+  Cycle  68 |  13931.0 ns | READ  | xAddress= 4 | xBus  =    40
+  Cycle  83 |  14081.0 ns | WRITE | yAddress= 4 | Result=    41
+  Cycle  84 |  14091.0 ns | READ  | xAddress= 5 | xBus  =   -33
+  Cycle  99 |  14241.0 ns | WRITE | yAddress= 5 | Result=    16
+  Cycle 100 |  14251.0 ns | READ  | xAddress= 6 | xBus  =     5
+  Cycle 115 |  14401.0 ns | WRITE | yAddress= 6 | Result=    93
+  Cycle 116 |  14411.0 ns | READ  | xAddress= 7 | xBus  =   -50
+  Cycle 131 |  14561.0 ns | WRITE | yAddress= 7 | Result=    23
+  Cycle 132 |  14571.0 ns | READ  | xAddress= 8 | xBus  =    18
+  Cycle 147 |  14721.0 ns | WRITE | yAddress= 8 | Result=    89
+  Cycle 148 |  14731.0 ns | READ  | xAddress= 9 | xBus  =    -9
+  Cycle 163 |  14881.0 ns | WRITE | yAddress= 9 | Result=   -52
+  Cycle 164 |  14891.0 ns | READ  | xAddress=10 | xBus  =    31
+  Cycle 179 |  15041.0 ns | WRITE | yAddress=10 | Result=     7
+  Cycle 180 |  15051.0 ns | READ  | xAddress=11 | xBus  =   -22
+  Cycle 195 |  15201.0 ns | WRITE | yAddress=11 | Result=  -162
+  Cycle 196 |  15211.0 ns | READ  | xAddress=12 | xBus  =    14
+  Cycle 211 |  15361.0 ns | WRITE | yAddress=12 | Result=   -98
+  Cycle 212 |  15371.0 ns | READ  | xAddress=13 | xBus  =    -6
+  Cycle 227 |  15521.0 ns | WRITE | yAddress=13 | Result=  -215
+  Cycle 228 |  15531.0 ns | READ  | xAddress=14 | xBus  =    27
+  Cycle 243 |  15681.0 ns | WRITE | yAddress=14 | Result=   -56
+  Cycle 244 |  15691.0 ns | READ  | xAddress=15 | xBus  =   -11
+  Cycle 259 |  15841.0 ns | WRITE | yAddress=15 | Result=    -8
+
+### Test: test_step3_overflow_wraparound (16-bit signed extremes (truncation & wrap-around))
+Inputs   x[0..15] : [32767, -32768, 30000, -30000, 25000, -25000, 16384, -16384, 32767, 32767, -32768, -32768, 12345, -23456, 31000, -31000]
+Expected (y[n]) : [0, 0, 32767, -1, -2770, -2, 22229, 32766, -26921, -29999, 11385, 13305, 26920, -30851, -29045, -8888]
+Actual   (y[n]) : [0, 0, 32767, -1, -2770, -2, 22229, 32766, -26921, -29999, 11385, 13305, 26920, -30851, -29045, -8888]
+Matches           : 16/16 | Status: PASS
+Memory Transactions:
+  Cycle   3 |  15923.0 ns | READ  | xAddress= 0 | xBus  = 32767
+  Cycle  19 |  16083.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |  16093.0 ns | READ  | xAddress= 1 | xBus  =-32768
+  Cycle  35 |  16243.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |  16253.0 ns | READ  | xAddress= 2 | xBus  = 30000
+  Cycle  51 |  16403.0 ns | WRITE | yAddress= 2 | Result= 32767
+  Cycle  52 |  16413.0 ns | READ  | xAddress= 3 | xBus  =-30000
+  Cycle  67 |  16563.0 ns | WRITE | yAddress= 3 | Result=    -1
+  Cycle  68 |  16573.0 ns | READ  | xAddress= 4 | xBus  = 25000
+  Cycle  83 |  16723.0 ns | WRITE | yAddress= 4 | Result= -2770
+  Cycle  84 |  16733.0 ns | READ  | xAddress= 5 | xBus  =-25000
+  Cycle  99 |  16883.0 ns | WRITE | yAddress= 5 | Result=    -2
+  Cycle 100 |  16893.0 ns | READ  | xAddress= 6 | xBus  = 16384
+  Cycle 115 |  17043.0 ns | WRITE | yAddress= 6 | Result= 22229
+  Cycle 116 |  17053.0 ns | READ  | xAddress= 7 | xBus  =-16384
+  Cycle 131 |  17203.0 ns | WRITE | yAddress= 7 | Result= 32766
+  Cycle 132 |  17213.0 ns | READ  | xAddress= 8 | xBus  = 32767
+  Cycle 147 |  17363.0 ns | WRITE | yAddress= 8 | Result=-26921
+  Cycle 148 |  17373.0 ns | READ  | xAddress= 9 | xBus  = 32767
+  Cycle 163 |  17523.0 ns | WRITE | yAddress= 9 | Result=-29999
+  Cycle 164 |  17533.0 ns | READ  | xAddress=10 | xBus  =-32768
+  Cycle 179 |  17683.0 ns | WRITE | yAddress=10 | Result= 11385
+  Cycle 180 |  17693.0 ns | READ  | xAddress=11 | xBus  =-32768
+  Cycle 195 |  17843.0 ns | WRITE | yAddress=11 | Result= 13305
+  Cycle 196 |  17853.0 ns | READ  | xAddress=12 | xBus  = 12345
+  Cycle 211 |  18003.0 ns | WRITE | yAddress=12 | Result= 26920
+  Cycle 212 |  18013.0 ns | READ  | xAddress=13 | xBus  =-23456
+  Cycle 227 |  18163.0 ns | WRITE | yAddress=13 | Result=-30851
+  Cycle 228 |  18173.0 ns | READ  | xAddress=14 | xBus  = 31000
+  Cycle 243 |  18323.0 ns | WRITE | yAddress=14 | Result=-29045
+  Cycle 244 |  18333.0 ns | READ  | xAddress=15 | xBus  =-31000
+  Cycle 259 |  18483.0 ns | WRITE | yAddress=15 | Result= -8888
+
+### Test: test_step3_random_seeded (Random signed 16-bit samples (seed=1405))
+Inputs   x[0..15] : [22615, -1283, -1818, -14192, -6449, -1137, 11080, 21215, 3609, -29968, 24300, -24819, 24537, 6748, 9728, 7629]
+Expected (y[n]) : [0, 0, 22615, 21332, -23407, 26654, -24534, 1775, -16744, 12549, 16750, 9805, 22329, -12584, 7610, -18184]
+Actual   (y[n]) : [0, 0, 22615, 21332, -23407, 26654, -24534, 1775, -16744, 12549, 16750, 9805, 22329, -12584, 7610, -18184]
+Matches           : 16/16 | Status: PASS
+Memory Transactions:
+  Cycle   3 |  18565.0 ns | READ  | xAddress= 0 | xBus  = 22615
+  Cycle  19 |  18725.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |  18735.0 ns | READ  | xAddress= 1 | xBus  = -1283
+  Cycle  35 |  18885.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |  18895.0 ns | READ  | xAddress= 2 | xBus  = -1818
+  Cycle  51 |  19045.0 ns | WRITE | yAddress= 2 | Result= 22615
+  Cycle  52 |  19055.0 ns | READ  | xAddress= 3 | xBus  =-14192
+  Cycle  67 |  19205.0 ns | WRITE | yAddress= 3 | Result= 21332
+  Cycle  68 |  19215.0 ns | READ  | xAddress= 4 | xBus  = -6449
+  Cycle  83 |  19365.0 ns | WRITE | yAddress= 4 | Result=-23407
+  Cycle  84 |  19375.0 ns | READ  | xAddress= 5 | xBus  = -1137
+  Cycle  99 |  19525.0 ns | WRITE | yAddress= 5 | Result= 26654
+  Cycle 100 |  19535.0 ns | READ  | xAddress= 6 | xBus  = 11080
+  Cycle 115 |  19685.0 ns | WRITE | yAddress= 6 | Result=-24534
+  Cycle 116 |  19695.0 ns | READ  | xAddress= 7 | xBus  = 21215
+  Cycle 131 |  19845.0 ns | WRITE | yAddress= 7 | Result=  1775
+  Cycle 132 |  19855.0 ns | READ  | xAddress= 8 | xBus  =  3609
+  Cycle 147 |  20005.0 ns | WRITE | yAddress= 8 | Result=-16744
+  Cycle 148 |  20015.0 ns | READ  | xAddress= 9 | xBus  =-29968
+  Cycle 163 |  20165.0 ns | WRITE | yAddress= 9 | Result= 12549
+  Cycle 164 |  20175.0 ns | READ  | xAddress=10 | xBus  = 24300
+  Cycle 179 |  20325.0 ns | WRITE | yAddress=10 | Result= 16750
+  Cycle 180 |  20335.0 ns | READ  | xAddress=11 | xBus  =-24819
+  Cycle 195 |  20485.0 ns | WRITE | yAddress=11 | Result=  9805
+  Cycle 196 |  20495.0 ns | READ  | xAddress=12 | xBus  = 24537
+  Cycle 211 |  20645.0 ns | WRITE | yAddress=12 | Result= 22329
+  Cycle 212 |  20655.0 ns | READ  | xAddress=13 | xBus  =  6748
+  Cycle 227 |  20805.0 ns | WRITE | yAddress=13 | Result=-12584
+  Cycle 228 |  20815.0 ns | READ  | xAddress=14 | xBus  =  9728
+  Cycle 243 |  20965.0 ns | WRITE | yAddress=14 | Result=  7610
+  Cycle 244 |  20975.0 ns | READ  | xAddress=15 | xBus  =  7629
+  Cycle 259 |  21125.0 ns | WRITE | yAddress=15 | Result=-18184
+
+### Test: test_step3_back_to_back_no_reset (Back-to-back run without rst (Run1=[100]*16, Run2=[1]*16))
+Inputs   x[0..15] : [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Expected (y[n]) : [0, 0, 1, 2, 4, 6, 9, 11, 12, 11, 9, 6, 3, 2, 3, 7]
+Actual   (y[n]) : [700, 700, 601, 502, 304, 106, -191, -389, -488, -389, -191, 106, 403, 502, 403, 7]
+Matches           : 1/16 | Status: FAIL
+Memory Transactions:
+  Cycle   3 |  23807.0 ns | READ  | xAddress= 0 | xBus  =     1
+  Cycle  19 |  23967.0 ns | WRITE | yAddress= 0 | Result=   700
+  Cycle  20 |  23977.0 ns | READ  | xAddress= 1 | xBus  =     1
+  Cycle  35 |  24127.0 ns | WRITE | yAddress= 1 | Result=   700
+  Cycle  36 |  24137.0 ns | READ  | xAddress= 2 | xBus  =     1
+  Cycle  51 |  24287.0 ns | WRITE | yAddress= 2 | Result=   601
+  Cycle  52 |  24297.0 ns | READ  | xAddress= 3 | xBus  =     1
+  Cycle  67 |  24447.0 ns | WRITE | yAddress= 3 | Result=   502
+  Cycle  68 |  24457.0 ns | READ  | xAddress= 4 | xBus  =     1
+  Cycle  83 |  24607.0 ns | WRITE | yAddress= 4 | Result=   304
+  Cycle  84 |  24617.0 ns | READ  | xAddress= 5 | xBus  =     1
+  Cycle  99 |  24767.0 ns | WRITE | yAddress= 5 | Result=   106
+  Cycle 100 |  24777.0 ns | READ  | xAddress= 6 | xBus  =     1
+  Cycle 115 |  24927.0 ns | WRITE | yAddress= 6 | Result=  -191
+  Cycle 116 |  24937.0 ns | READ  | xAddress= 7 | xBus  =     1
+  Cycle 131 |  25087.0 ns | WRITE | yAddress= 7 | Result=  -389
+  Cycle 132 |  25097.0 ns | READ  | xAddress= 8 | xBus  =     1
+  Cycle 147 |  25247.0 ns | WRITE | yAddress= 8 | Result=  -488
+  Cycle 148 |  25257.0 ns | READ  | xAddress= 9 | xBus  =     1
+  Cycle 163 |  25407.0 ns | WRITE | yAddress= 9 | Result=  -389
+  Cycle 164 |  25417.0 ns | READ  | xAddress=10 | xBus  =     1
+  Cycle 179 |  25567.0 ns | WRITE | yAddress=10 | Result=  -191
+  Cycle 180 |  25577.0 ns | READ  | xAddress=11 | xBus  =     1
+  Cycle 195 |  25727.0 ns | WRITE | yAddress=11 | Result=   106
+  Cycle 196 |  25737.0 ns | READ  | xAddress=12 | xBus  =     1
+  Cycle 211 |  25887.0 ns | WRITE | yAddress=12 | Result=   403
+  Cycle 212 |  25897.0 ns | READ  | xAddress=13 | xBus  =     1
+  Cycle 227 |  26047.0 ns | WRITE | yAddress=13 | Result=   502
+  Cycle 228 |  26057.0 ns | READ  | xAddress=14 | xBus  =     1
+  Cycle 243 |  26207.0 ns | WRITE | yAddress=14 | Result=   403
+  Cycle 244 |  26217.0 ns | READ  | xAddress=15 | xBus  =     1
+  Cycle 259 |  26367.0 ns | WRITE | yAddress=15 | Result=     7
+
+### Test: test_step3_tap_cycle_latency (Cycle latency check (READ-to-WRITE must be 17 cycles for all 16 taps))
+Inputs   x[0..15] : [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Expected (cycles) : [17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17]
+Actual   (cycles) : [16, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
+Matches           : 0/16 | Status: FAIL
+Memory Transactions:
+  Cycle   3 |  26449.0 ns | READ  | xAddress= 0 | xBus  =     1
+  Cycle  19 |  26609.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |  26619.0 ns | READ  | xAddress= 1 | xBus  =     1
+  Cycle  35 |  26769.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |  26779.0 ns | READ  | xAddress= 2 | xBus  =     1
+  Cycle  51 |  26929.0 ns | WRITE | yAddress= 2 | Result=     1
+  Cycle  52 |  26939.0 ns | READ  | xAddress= 3 | xBus  =     1
+  Cycle  67 |  27089.0 ns | WRITE | yAddress= 3 | Result=     2
+  Cycle  68 |  27099.0 ns | READ  | xAddress= 4 | xBus  =     1
+  Cycle  83 |  27249.0 ns | WRITE | yAddress= 4 | Result=     4
+  Cycle  84 |  27259.0 ns | READ  | xAddress= 5 | xBus  =     1
+  Cycle  99 |  27409.0 ns | WRITE | yAddress= 5 | Result=     6
+  Cycle 100 |  27419.0 ns | READ  | xAddress= 6 | xBus  =     1
+  Cycle 115 |  27569.0 ns | WRITE | yAddress= 6 | Result=     9
+  Cycle 116 |  27579.0 ns | READ  | xAddress= 7 | xBus  =     1
+  Cycle 131 |  27729.0 ns | WRITE | yAddress= 7 | Result=    11
+  Cycle 132 |  27739.0 ns | READ  | xAddress= 8 | xBus  =     1
+  Cycle 147 |  27889.0 ns | WRITE | yAddress= 8 | Result=    12
+  Cycle 148 |  27899.0 ns | READ  | xAddress= 9 | xBus  =     1
+  Cycle 163 |  28049.0 ns | WRITE | yAddress= 9 | Result=    11
+  Cycle 164 |  28059.0 ns | READ  | xAddress=10 | xBus  =     1
+  Cycle 179 |  28209.0 ns | WRITE | yAddress=10 | Result=     9
+  Cycle 180 |  28219.0 ns | READ  | xAddress=11 | xBus  =     1
+  Cycle 195 |  28369.0 ns | WRITE | yAddress=11 | Result=     6
+  Cycle 196 |  28379.0 ns | READ  | xAddress=12 | xBus  =     1
+  Cycle 211 |  28529.0 ns | WRITE | yAddress=12 | Result=     3
+  Cycle 212 |  28539.0 ns | READ  | xAddress=13 | xBus  =     1
+  Cycle 227 |  28689.0 ns | WRITE | yAddress=13 | Result=     2
+  Cycle 228 |  28699.0 ns | READ  | xAddress=14 | xBus  =     1
+  Cycle 243 |  28849.0 ns | WRITE | yAddress=14 | Result=     3
+  Cycle 244 |  28859.0 ns | READ  | xAddress=15 | xBus  =     1
+  Cycle 259 |  29009.0 ns | WRITE | yAddress=15 | Result=     7
