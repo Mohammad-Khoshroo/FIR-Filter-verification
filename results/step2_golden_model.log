@@ -1,0 +1,63 @@
+========================================================================
+Step 2 - Part 2 Golden Model Verification
+========================================================================
+Inputs   x[0..15] : [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Expected y[0..15] : [0, 0, 1, 2, 4, 6, 9, 11, 12, 11, 9, 6, 3, 2, 3, 7]
+Actual   y[0..15] : [0, 0, 1, 2, 4, 6, 9, 11, 12, 11, 9, 6, 3, 2, 3, 7]
+Matches           : 16/16
+done              : 1
+Status            : PASS
+
+Sample-by-Sample Comparison:
+  Idx |   Input | Expected |   Actual | Match
+  ----+---------+----------+----------+------
+    0 |       1 |        0 |        0 | PASS
+    1 |       1 |        0 |        0 | PASS
+    2 |       1 |        1 |        1 | PASS
+    3 |       1 |        2 |        2 | PASS
+    4 |       1 |        4 |        4 | PASS
+    5 |       1 |        6 |        6 | PASS
+    6 |       1 |        9 |        9 | PASS
+    7 |       1 |       11 |       11 | PASS
+    8 |       1 |       12 |       12 | PASS
+    9 |       1 |       11 |       11 | PASS
+   10 |       1 |        9 |        9 | PASS
+   11 |       1 |        6 |        6 | PASS
+   12 |       1 |        3 |        3 | PASS
+   13 |       1 |        2 |        2 | PASS
+   14 |       1 |        3 |        3 | PASS
+   15 |       1 |        7 |        7 | PASS
+
+Memory Transactions:
+  Cycle   3 |    61.0 ns | READ  | xAddress= 0 | xBus  =     1
+  Cycle  20 |   231.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  21 |   241.0 ns | READ  | xAddress= 1 | xBus  =     1
+  Cycle  36 |   391.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  37 |   401.0 ns | READ  | xAddress= 2 | xBus  =     1
+  Cycle  52 |   551.0 ns | WRITE | yAddress= 2 | Result=     1
+  Cycle  53 |   561.0 ns | READ  | xAddress= 3 | xBus  =     1
+  Cycle  68 |   711.0 ns | WRITE | yAddress= 3 | Result=     2
+  Cycle  69 |   721.0 ns | READ  | xAddress= 4 | xBus  =     1
+  Cycle  84 |   871.0 ns | WRITE | yAddress= 4 | Result=     4
+  Cycle  85 |   881.0 ns | READ  | xAddress= 5 | xBus  =     1
+  Cycle 100 |  1031.0 ns | WRITE | yAddress= 5 | Result=     6
+  Cycle 101 |  1041.0 ns | READ  | xAddress= 6 | xBus  =     1
+  Cycle 116 |  1191.0 ns | WRITE | yAddress= 6 | Result=     9
+  Cycle 117 |  1201.0 ns | READ  | xAddress= 7 | xBus  =     1
+  Cycle 132 |  1351.0 ns | WRITE | yAddress= 7 | Result=    11
+  Cycle 133 |  1361.0 ns | READ  | xAddress= 8 | xBus  =     1
+  Cycle 148 |  1511.0 ns | WRITE | yAddress= 8 | Result=    12
+  Cycle 149 |  1521.0 ns | READ  | xAddress= 9 | xBus  =     1
+  Cycle 164 |  1671.0 ns | WRITE | yAddress= 9 | Result=    11
+  Cycle 165 |  1681.0 ns | READ  | xAddress=10 | xBus  =     1
+  Cycle 180 |  1831.0 ns | WRITE | yAddress=10 | Result=     9
+  Cycle 181 |  1841.0 ns | READ  | xAddress=11 | xBus  =     1
+  Cycle 196 |  1991.0 ns | WRITE | yAddress=11 | Result=     6
+  Cycle 197 |  2001.0 ns | READ  | xAddress=12 | xBus  =     1
+  Cycle 212 |  2151.0 ns | WRITE | yAddress=12 | Result=     3
+  Cycle 213 |  2161.0 ns | READ  | xAddress=13 | xBus  =     1
+  Cycle 228 |  2311.0 ns | WRITE | yAddress=13 | Result=     2
+  Cycle 229 |  2321.0 ns | READ  | xAddress=14 | xBus  =     1
+  Cycle 244 |  2471.0 ns | WRITE | yAddress=14 | Result=     3
+  Cycle 245 |  2481.0 ns | READ  | xAddress=15 | xBus  =     1
+  Cycle 260 |  2631.0 ns | WRITE | yAddress=15 | Result=     7

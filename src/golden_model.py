@@ -1,9 +1,9 @@
-from src.utils import to_signed_16
+from utils import to_signed_16
 
 COEFFS: list[int] = [0, 0, 1, 1, 2, 2, 3, 2, 1, -1, -2, -3, -3, -1, 1, 4]
 
 
-def fir_reference_model(
+def fir_golden_model(
     samples: list[int],
     coeffs: list[int] = COEFFS,
 ) -> list[int]:
