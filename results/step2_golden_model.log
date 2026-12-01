@@ -29,35 +29,35 @@ Sample-by-Sample Comparison:
    15 |       1 |        7 |        7 | PASS
 
 Memory Transactions:
-  Cycle   3 |    61.0 ns | READ  | xAddress= 0 | xBus  =     1
-  Cycle  20 |   231.0 ns | WRITE | yAddress= 0 | Result=     0
-  Cycle  21 |   241.0 ns | READ  | xAddress= 1 | xBus  =     1
-  Cycle  36 |   391.0 ns | WRITE | yAddress= 1 | Result=     0
-  Cycle  37 |   401.0 ns | READ  | xAddress= 2 | xBus  =     1
-  Cycle  52 |   551.0 ns | WRITE | yAddress= 2 | Result=     1
-  Cycle  53 |   561.0 ns | READ  | xAddress= 3 | xBus  =     1
-  Cycle  68 |   711.0 ns | WRITE | yAddress= 3 | Result=     2
-  Cycle  69 |   721.0 ns | READ  | xAddress= 4 | xBus  =     1
-  Cycle  84 |   871.0 ns | WRITE | yAddress= 4 | Result=     4
-  Cycle  85 |   881.0 ns | READ  | xAddress= 5 | xBus  =     1
-  Cycle 100 |  1031.0 ns | WRITE | yAddress= 5 | Result=     6
-  Cycle 101 |  1041.0 ns | READ  | xAddress= 6 | xBus  =     1
-  Cycle 116 |  1191.0 ns | WRITE | yAddress= 6 | Result=     9
-  Cycle 117 |  1201.0 ns | READ  | xAddress= 7 | xBus  =     1
-  Cycle 132 |  1351.0 ns | WRITE | yAddress= 7 | Result=    11
-  Cycle 133 |  1361.0 ns | READ  | xAddress= 8 | xBus  =     1
-  Cycle 148 |  1511.0 ns | WRITE | yAddress= 8 | Result=    12
-  Cycle 149 |  1521.0 ns | READ  | xAddress= 9 | xBus  =     1
-  Cycle 164 |  1671.0 ns | WRITE | yAddress= 9 | Result=    11
-  Cycle 165 |  1681.0 ns | READ  | xAddress=10 | xBus  =     1
-  Cycle 180 |  1831.0 ns | WRITE | yAddress=10 | Result=     9
-  Cycle 181 |  1841.0 ns | READ  | xAddress=11 | xBus  =     1
-  Cycle 196 |  1991.0 ns | WRITE | yAddress=11 | Result=     6
-  Cycle 197 |  2001.0 ns | READ  | xAddress=12 | xBus  =     1
-  Cycle 212 |  2151.0 ns | WRITE | yAddress=12 | Result=     3
-  Cycle 213 |  2161.0 ns | READ  | xAddress=13 | xBus  =     1
-  Cycle 228 |  2311.0 ns | WRITE | yAddress=13 | Result=     2
-  Cycle 229 |  2321.0 ns | READ  | xAddress=14 | xBus  =     1
-  Cycle 244 |  2471.0 ns | WRITE | yAddress=14 | Result=     3
-  Cycle 245 |  2481.0 ns | READ  | xAddress=15 | xBus  =     1
-  Cycle 260 |  2631.0 ns | WRITE | yAddress=15 | Result=     7
+  Cycle   3 |  2713.0 ns | READ  | xAddress= 0 | xBus  =     1
+  Cycle  19 |  2873.0 ns | WRITE | yAddress= 0 | Result=     0
+  Cycle  20 |  2883.0 ns | READ  | xAddress= 1 | xBus  =     1
+  Cycle  35 |  3033.0 ns | WRITE | yAddress= 1 | Result=     0
+  Cycle  36 |  3043.0 ns | READ  | xAddress= 2 | xBus  =     1
+  Cycle  51 |  3193.0 ns | WRITE | yAddress= 2 | Result=     1
+  Cycle  52 |  3203.0 ns | READ  | xAddress= 3 | xBus  =     1
+  Cycle  67 |  3353.0 ns | WRITE | yAddress= 3 | Result=     2
+  Cycle  68 |  3363.0 ns | READ  | xAddress= 4 | xBus  =     1
+  Cycle  83 |  3513.0 ns | WRITE | yAddress= 4 | Result=     4
+  Cycle  84 |  3523.0 ns | READ  | xAddress= 5 | xBus  =     1
+  Cycle  99 |  3673.0 ns | WRITE | yAddress= 5 | Result=     6
+  Cycle 100 |  3683.0 ns | READ  | xAddress= 6 | xBus  =     1
+  Cycle 115 |  3833.0 ns | WRITE | yAddress= 6 | Result=     9
+  Cycle 116 |  3843.0 ns | READ  | xAddress= 7 | xBus  =     1
+  Cycle 131 |  3993.0 ns | WRITE | yAddress= 7 | Result=    11
+  Cycle 132 |  4003.0 ns | READ  | xAddress= 8 | xBus  =     1
+  Cycle 147 |  4153.0 ns | WRITE | yAddress= 8 | Result=    12
+  Cycle 148 |  4163.0 ns | READ  | xAddress= 9 | xBus  =     1
+  Cycle 163 |  4313.0 ns | WRITE | yAddress= 9 | Result=    11
+  Cycle 164 |  4323.0 ns | READ  | xAddress=10 | xBus  =     1
+  Cycle 179 |  4473.0 ns | WRITE | yAddress=10 | Result=     9
+  Cycle 180 |  4483.0 ns | READ  | xAddress=11 | xBus  =     1
+  Cycle 195 |  4633.0 ns | WRITE | yAddress=11 | Result=     6
+  Cycle 196 |  4643.0 ns | READ  | xAddress=12 | xBus  =     1
+  Cycle 211 |  4793.0 ns | WRITE | yAddress=12 | Result=     3
+  Cycle 212 |  4803.0 ns | READ  | xAddress=13 | xBus  =     1
+  Cycle 227 |  4953.0 ns | WRITE | yAddress=13 | Result=     2
+  Cycle 228 |  4963.0 ns | READ  | xAddress=14 | xBus  =     1
+  Cycle 243 |  5113.0 ns | WRITE | yAddress=14 | Result=     3
+  Cycle 244 |  5123.0 ns | READ  | xAddress=15 | xBus  =     1
+  Cycle 259 |  5273.0 ns | WRITE | yAddress=15 | Result=     7
